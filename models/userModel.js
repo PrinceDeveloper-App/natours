@@ -113,7 +113,7 @@ userSchema.methods.createPasswordResetToken = function() {
     //resetToken = Send in mail and passwordResetToken = Saved in database
     console.log({resetToken}, this.passwordResetToken);
      //for 10 minutes
-    this.passwordResetExpires= Date.now() * 10 * 60 * 1000;
+    this.passwordResetExpires = Date.now() + 10 * 60 * 1000;
      // sen only unencrypted password token via mail.. encrypted version stored on server for later verification
     return resetToken;
 }
