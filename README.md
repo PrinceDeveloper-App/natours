@@ -508,9 +508,3 @@ This project was built as part of a Node.js learning journey, inspired by Jonas 
 ## Author
 
 **Prince Mathew**
-
----
-
-## License
-
-ISC
